@@ -1,0 +1,19 @@
+README
+
+Versão 2.1 – 12/11/2026
+Arquivo: SIPGS_Jornada_Usuario_Simulador_Orcamentario_v2.1.docx
+
+O que mudou:
+
+Jornada atualizada para o protótipo novo, no padrão do Design System CAIXA, com todas as imagens e textos das Etapas 01 a 08 revisados.
+Entraram as Regras Personalizadas (Etapa 05) e a tela de Simulações salvas (Etapa 08).
+Ajustes feitos a partir da apresentação de validação com a CAIXA:
+acesso pelo SSO corporativo;
+perfil único no MVP 1;
+escopo separado entre MVP 1 e entregas seguintes;
+regras de visibilidade e de identificação das simulações;
+diferença entre executar e salvar.
+Nova seção “Pontos em Validação”, com 24 itens a tratar com UX e negócio antes da homologação.
+Referências corrigidas e DRAFTs de SSO, Salvamento e Chat IA incluídos.
+
+As versões anteriores (1.0 e 2.0) continuam na pasta só para histórico. A versão vigente é a 2.1.
