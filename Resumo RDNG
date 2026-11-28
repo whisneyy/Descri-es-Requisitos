@@ -1,0 +1,71 @@
+Li as três reuniões inteiras. Em resumo: a sua tarefa nesta sprint é a STRY00072096 (Simulador – Módulo de Utilização), com entrega até sexta. No começo da primeira reunião a Angélica ia te passar outra HU, mas isso mudou na terceira. Abaixo está o detalhe, na ordem em que as coisas foram acontecendo.
+
+Um cuidado antes: a transcrição automática embaralhou vários números de HU (aparece "6435", "64135", "623", "663", "87369"…). Onde eu tive dúvida, deixei marcado.
+
+1. O que é seu
+
+HU: STRY00072096 – SIPGS – Simulador – Módulo de Utilização
+
+Foi definida na terceira reunião: "eu vou subir a 62314, o Alexandre vai subir a 70086 e o Whisney a 72096".
+O Alexandre disse que é "barbada": é só fazer a reversa e subir.
+A base é o documento que a Priscila já fez e que está no box dela. Esse documento já está no seu GitHub: "Documento de Requisitos Funcionais – STRY00072096", versão 2.0 de 23/09/2026, da Priscila. Ele tem critérios de ingresso e permanência, cesta de benefícios, regra de proteção e regras de negócio.
+O Alexandre ficou de te mandar o arquivo pelo Teams da Engesoftware, porque o da Caixa não dá. Ele comentou que fez a reversa dele usando o Copilot.
+Prazo: sexta-feira, que é o fim da sprint. Você perguntou se era para hoje e os dois disseram que não, que é até sexta.
+
+Fique atento a um detalhe: a Angélica chamou a 72096 de "critério de elegibilidade", mas quem trata elegibilidade é a 70086 do Alexandre. A 72096 é a dos parâmetros simuláveis (valores, faixas etárias, prazos, regra de proteção). Pelo documento da Priscila, a sua é essa mesma.
+
+2. Como fazer: o padrão combinado
+
+Esse foi o ponto mais importante para a forma de entregar. Seriam dois artefatos no RDNG:
+
+Descrição Funcional (DF)
+É você quem cria, para o artefato ficar no seu nome.
+Segue o mesmo "formatinho" da DF que a Angélica abriu na tela.
+Ela usou a DF 002 para a dela. Pelo que deu para entender, a sua seria a DF 003, mas vale confirmar.
+Na DF, as regras são nomeadas (RN 001, RN 002…).
+Documento de Regras de Negócio (RN)
+Tem que ficar na pasta de regras de negócio do assunto e estar vinculado à DF.
+A Angélica achava que era um arquivo por RN.
+O Alexandre explicou que, nos projetos da Caixa (Sibec e outros), o padrão é um único documento com todas as regras daquela DF.
+Ficou decidido assim para os três: "vamos fazer dessa forma mesmo, Whisney, deixar um documento só". Se alguém reclamar depois, eles reorganizam.
+
+Mais uma coisa: a "Manter perfis de acesso" (Gestão de Acesso) foi criada errada no RDNG, como "Especificação de Casos de Uso". A Angélica tentou excluir e não conseguiu, então deixou como está. Não use esse artefato como modelo.
+
+3. O que mudou ao longo das reuniões
+Primeira reunião: a Angélica ia te passar a HU de gestão da folha de pagamento do SIBEC. A ideia era fazer igual à dela da Base Municipal (62314): conferir com a Helô o que já está implementado e trazer para a HU.
+Terceira reunião: ela disse "essa era a que eu tava passando pro Whisney, mas ok", e você ficou com a 72096. A folha do SIBEC não está na sprint. Quem está levantando as dúvidas dela agora é o Alexandre (quando roda, se tem ícone na tela, se o arquivo antigo é mantido quando a importação dá erro).
+Sobre a 125214 / 25214 ("mudança no campo"):
+a Angélica lembrou que essa já tinha ficado com você;
+ela procurou o documento e não achou;
+comentou que talvez precise de um refinamento completo.
+
+Ninguém fechou nada sobre ela. Vale confirmar com a Angélica se continua com você.
+
+4. Contexto da sprint e de quem faz o quê
+Sprint 3:
+62314 (Angélica);
+70086 (Alexandre, pronta);
+72096 (você).
+
+A Login Caixa (64567) e outra que já estava no RDNG/box também foram migradas porque não havia ambiente de teste. A Login Caixa ainda não tem o "tipo de perfil".
+
+A HU grande do 4º trimestre ("6435"/"64135", gestão da base): ela se desdobrou em várias. Por enquanto ela fica de lado e eles entregam as filhas aos poucos.
+Próximas HUs do time da GP (front + BFF): segundo a Priscila, são a 242 (Visualização dos Resultados) e a 376 (Comparativo). A 242 é nova, não é reversa. Do lado do simulador, não sobrou nenhuma reversa. A Priscila ia confirmar com a Kátia e o time se a 376 entra, para levar na planning de segunda.
+Motor de regras e gestão de base (de-para, campos): ficam com a AWS. A Angélica vai levantar quais HUs eles precisam. A de-para dos campos da Base Municipal pode entrar logo, por causa do Excel de layout que mandaram na daily técnica.
+Gestão de Acesso / Abrangência: fica para depois.
+Ritos: a review é na sexta e a planning na segunda.
+A Priscila sai de férias em 01/12.
+A Kátia é quem repassa as HUs para o desenvolvimento. A Angélica ia passar o contato dela.
+O dia 30 tem o feriado do Dia do Evangélico.
+Envio para o Robert/PO:
+vai só o link da coleção da Sprint 2;
+a Sprint 3 não vai antes de terminar, para não abrir discussão sobre algo que ainda não está pronto;
+a mensagem combinada foi "estamos finalizando os links das HUs desta sprint atual";
+quando a sprint fechar, aí sim vai a coleção.
+5. Checklist para você
+Pegar com o Alexandre o arquivo da 72096 que está no box da Priscila. Você já tem uma cópia no GitHub.
+Confirmar com a Angélica o número da sua DF (003?) e onde fica a pasta de RN da 72096.
+Criar a DF no RDNG, no seu nome, no formato do modelo, com as regras nomeadas.
+Criar um único documento de RN com todas as regras e vinculá-lo à DF.
+Subir até sexta e não mandar para o PO antes de a sprint fechar.
+Perguntar sobre a 125214: se continua com você e se precisa de refinamento.
